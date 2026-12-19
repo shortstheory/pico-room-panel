@@ -1,0 +1,6 @@
+*.key
+*.pass
+wifi.json
+buttons.json
+__pycache__/
+.DS_Store
